@@ -1,0 +1,54 @@
+/*-- scss:defaults --*/
+
+$font-family-sans-serif: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
+$headings-font-family: "Playfair Display", Georgia, serif;
+
+$body-bg: #fbfcfc;
+$body-color: #2b2b2b;
+$primary: #2f5d62;
+$link-color: #2f5d62;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap');
+
+.name-banner {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle-role {
+  font-size: 1.35rem;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.subtitle-affil {
+  font-size: 1.15rem;
+  font-weight: 300;
+  color: #6b6b6b;
+  margin-bottom: 2.5rem;
+}
+
+.interest-tag {
+  display: inline-block;
+  border: 1px solid #d9cfc2;
+  border-radius: 6px;
+  padding: 0.45rem 1rem;
+  margin: 0.3rem 0.4rem 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.photo-frame {
+  background-color: #e4ecec;
+  padding: 0.9rem;
+  display: inline-block;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+}

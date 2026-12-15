@@ -3,22 +3,22 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
+    - Fizzah_Malik_CV.pdf
 
 website:
   title: "Fizzah Malik"
   navbar:
-    left:
+    right:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: Fizzah_Malik_CV.pdf
+        text: CV
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
-
-
-
+    theme: [cosmo, custom.scss]
+    toc: false

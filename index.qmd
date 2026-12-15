@@ -1,7 +1,41 @@
 ---
-title: "Fizzah Malik"
+title: ""
 ---
 
-This is a Quarto website.
+::: {.name-banner}
+Fizzah Malik
+:::
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.subtitle-role}
+PhD Student in Economics
+:::
+
+::: {.subtitle-affil}
+University of Pittsburgh
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-7}
+
+I am a third-year PhD student in the Department of Economics at the University of Pittsburgh. I am an applied microeconomist working on empirical questions in environmental economics, with an interest in behavioral and experimental economics. My current work examines how air pollution affects worker productivity in low- and middle-income countries.
+
+Before starting my PhD, I spent six years in research roles in Pakistan, including at the Center for Economic Research in Pakistan (CERP), where I managed field operations for randomized controlled trials on citizen engagement and maternal health. I hold an MSc in Behavioral Economics from Tilburg University and a BSc in Economics from LUMS.
+
+You can contact me at [fizzah.malik@pitt.edu](mailto:fizzah.malik@pitt.edu).
+
+### Research interests
+
+[Applied Microeconomics]{.interest-tag}
+[Environmental Economics]{.interest-tag}
+[Experimental and Behavioral Economics]{.interest-tag}
+
+:::
+
+::: {.g-col-12 .g-col-md-5}
+::: {.photo-frame}
+![](headshot.JPG)
+:::
+:::
+
+:::

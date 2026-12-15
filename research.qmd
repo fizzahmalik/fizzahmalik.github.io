@@ -1,0 +1,11 @@
+---
+title: "Research"
+---
+
+## Working Papers
+
+**Air Pollution and Productivity: Evidence from Survey Data across 44 Countries**
+
+## Publications
+
+Raza, A.A., Naseem, M., Hayat Qasmi, N., Randhawa, S., Taimur, B., St-Onge Ahmad, S., Hirshleifer, S., Rezaee, A., Malik, F., and Vashistha, A. (2022). "Fostering Engagement of Under-served Communities with Credible Health Information on Social Media." *Proceedings of the ACM Web Conference*.
