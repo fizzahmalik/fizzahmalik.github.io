@@ -1,11 +1,27 @@
----
+﻿---
 title: "Research"
 ---
 
 ## Working Papers
 
-**Air Pollution and Productivity: Evidence from Survey Data across 44 Countries**
+::: {.paper-title}
+Air Pollution and Productivity: Evidence from Survey Data across 44 Countries
+:::
+
+::: {.paper-note}
+Draft available upon request
+:::
+
+::: {.callout-note collapse="true"}
+## Abstract
+
+This paper examines the impact of fine particulate matter (PM2.5) on the productivity of Demographic and Health Surveys interviewers. Using data from nearly 16,000 interviewers in 44 countries, I find that interviews conducted on days above 200 µg/m³ contain 6% more data-quality flags than those on days below 25. Interviewers complete the same number of interviews while shortening their working day by approximately 10 minutes. The effect on data-quality flags is larger in places where pollution is usually higher, which points to sensitization rather than adaptation to chronic exposure.
+:::
 
 ## Publications
 
-Raza, A.A., Naseem, M., Hayat Qasmi, N., Randhawa, S., Taimur, B., St-Onge Ahmad, S., Hirshleifer, S., Rezaee, A., Malik, F., and Vashistha, A. (2022). "Fostering Engagement of Under-served Communities with Credible Health Information on Social Media." *Proceedings of the ACM Web Conference*.
+Raza, A.A., Naseem, M., Hayat Qasmi, N., Randhawa, S., Taimur, B., St-Onge Ahmad, S., Hirshleifer, S., Rezaee, A., Malik, F., and Vashistha, A. (2022). "Fostering Engagement of Under-served Communities with Credible Health Information on Social Media." *Proceedings of the ACM Web Conference*. [[Link]](https://dl.acm.org/doi/10.1145/3485447.3512267)
+
+## Policy Report
+
+Waheed, Z., Mogilevskii, R., Enikeeva, Z., Iamshchikova, M., and Malik, F. (2020). "Opportunities and Challenges for Agri-Food Trade Between Kyrgyzstan and Pakistan." CAREC Institute.

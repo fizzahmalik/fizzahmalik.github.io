@@ -52,3 +52,41 @@ $link-color: #2f5d62;
   display: block;
   width: 100%;
 }
+
+.callout-note {
+  border: none !important;
+  border-left: 3px solid #2f5d62 !important;
+  background: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.callout-note .callout-header {
+  background: none !important;
+  border: none !important;
+  padding-left: 0 !important;
+  font-weight: 600;
+  color: #2f5d62;
+}
+
+.callout-note .callout-icon-container {
+  display: none !important;
+}
+
+.callout-note .callout-body {
+  padding-left: 0 !important;
+}
+
+.paper-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.15rem;
+}
+
+.paper-note {
+  color: #6b6b6b;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+}
