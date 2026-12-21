@@ -7,6 +7,7 @@ project:
 
 website:
   title: "Fizzah Malik"
+  description: "Fizzah Malik is a PhD student in Economics at the University of Pittsburgh, working on environmental, behavioral, and experimental economics."
   navbar:
     pinned: true
     right:
