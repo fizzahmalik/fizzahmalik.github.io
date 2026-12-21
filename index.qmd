@@ -1,7 +1,6 @@
 ---
-title: ""
 pagetitle: "Fizzah Malik | Economics, University of Pittsburgh"
-description: "PhD student in Economics at the University of Pittsburgh working on environmental, behavioral, and experimental economics."
+description-meta: "PhD student in Economics at the University of Pittsburgh working on environmental, behavioral, and experimental economics."
 ---
 
 ::: {.name-banner}
